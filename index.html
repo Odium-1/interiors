@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interiors</title>
+    <link rel="icon" href="data:image/png;base64,iVBORw0KGgo=">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script type="text/javascript" src="js/monScript.js" defer></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header container-fluid text-center">
+        <div id="top"></div>
+        <div id="title">
+            <h6>Magazine en Ligne </h6>
+            <h1 class="text-uppercase">INTERIORS</h1>
+            <h6> Nos Meilleures Idées
+            </h6>
+        </div>
+
+        <!-- Navbar -->
+        <div id="nav" class="box">
+            <div class="d-block d-md-none">
+                <button id="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span><i class="fa-solid fa-bars"></i></span>
+                </button>
+            </div>
+            <div id="menu" class="navbar-collapse collapse justify-content-center d-md-block">
+                <ul class="navbar-nav text-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">
+                            O<span class="numbers">1</span>.Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            O<span class="numbers">2</span>.A propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            O<span class="numbers">3</span>.Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            O<span class="numbers">4</span>.Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            O<span class="numbers">5</span>.Les News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">
+                            O<span class="numbers">6</span>.Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- bootstrap carousel-->
+        <div id="carouselIndex" class="carousel slide d-none d-md-block">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/chambre-blanche.jpg" class="d-block w-100" alt="Chambre blanche">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/salon.jpg" class="d-block w-100" alt="Salon">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/chambre-rose.jpg" class="d-block w-100" alt="Chambre rose">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/cuisine.jpg" class="d-block w-100" alt="Cuisine">
+                </div>
+            </div>
+            <div class="carousel-caption text-uppercase">
+                <h4>Pour trouver <span class="h1 big">les meilleures</span> solutions...</h4>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselIndex" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselIndex" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div id="separator" class="d-flex">
+            <div class="bg-grey"></div>
+            <span id="subTitle">
+                <h6 class="text-uppercase fw-bold">Nouvelle collection</h6>
+            </span>
+            <div class="bg-grey"></div>
+        </div>
+
+        <!-- En Avant -->
+        <section id="enAvant" class="row text-uppercase justify-content-between">
+            <article class="col-5 col-md-2  box">
+                <p>Chambres</p>
+                <img src="images/vignette-chambre.jpg" alt="Chambre">
+            </article>
+            <article class="col-5 col-md-2  box">
+                <p>Cuisines</p>
+                <img src="images/vignette-cuisine.jpg" alt="Cuisine">
+            </article>
+            <div class="divider"></div>
+            <article class="col-md-2 col-sm-2 box">
+                <p>Salons</p>
+                <img src="images/vignette-fauteuil.jpg" alt="Salons">
+            </article>
+            <article class="col-md-2 col-sm-2 box">
+                <p>Bains</p>
+                <img src="images/vignette-sallebain.jpg" alt="Bains">
+            </article>
+        </section>
+
+        <!-- Bottom section -->
+        <div id="wrap" class="row w-100">
+            <!-- News -->
+            <section id="news" class="col-12 col-md-3 ">
+                <h6 class="fw-bold text-center">Dernières News</h6>
+                <div class="responsive-flex-wrap">
+                    <div id="ask1" class="button box p-4" data-bs-toggle="modal" data-bs-target="#newsModal">
+                        <p class="fw-bold text-uppercase"><span class="numbers">21</span> Octobre <span
+                                class="numbers">2020</span></p>
+                        <p>Découvrez notre collection Lodge et ses différents éléments modulables et créez ainsi votre
+                            combinaison!...</p>
+                        <p class="fw-bold text-end m-0">+ D'INFOS</p>
+                    </div>
+                    <div id="ask2" class="button box p-4" data-bs-toggle="modal" data-bs-target="#newsModal">
+                        <p class="fw-bold text-uppercase"><span class="numbers">14</span> Octobre <span
+                                class="numbers">2020</span></p>
+                        <p>Venez dès à présent découvrir dans notre magasin Interior's, l'opération Petits meubles enfants
+                            du <span class="numbers">14</span> novembre au <span class="numbers">31</span> décembre l ...
+                        </p>
+                        <p class="fw-bold text-end m-0">+ D'INFOS</p>
+                    </div>
+                </div>
+            </section>
+         
+            <!-- Deuxième partie -->
+            <div class="col row">
+                <!-- Middle -->
+                <section id="intro" class="col">
+                    <h5 class="fw-bold">Quelques mots sur notre société</h5>
+                    <p>
+                        Découvrez notre sélection de meubles contemporains et de mobilier moderne et design pour aménager
+                        votre intérieur. Plus de <span class="numbers">10</span>,<span class="numbers">000</span> objets
+                        deco et design en vente.
+                    </p>
+                    <p>> Préparer vos cadeaux et vous faire plaisir avec des milliers de produits disponibles et livrés chez
+                        vous en <span class="numbers">24</span>/<span class="numbers">48</span>h !</p>
+                    <p>> Noël <span class="numbers">2021</span> est déjà là! Célébrez un Noël design avec notre sélection
+                        d'idées de cadeaux originales
+                        et insolites. Découvrez notre sélection d'objets ludiques et insolites et faites le plein d'idées !
+                    </p>
+                    <p id="ask3" class="button w-25 border" data-bs-toggle="modal" data-bs-target="#newsModal">+ D'INFOS</p>
+                </section>
+                <!-- Side bar -->
+                <div id="side-bar" class="col">
+                    <div id="pub">
+                        <p class="text-uppercase ad-caption">Réservez<br>notre<br>catalogue</p>
+                        <p class="ad-button-caption" data-bs-toggle="modal" data-bs-target="#adModal">Cliquer<br>ICI</p>
+                        <img src="images/fond-book.png" alt="catalogue">
+                    </div>
+                    <nav class="p-3">
+                        <h5 class="fw-bold">Références</h5>
+                        <ul class="p-0">
+                            <li><a href="#">Expositions</a></li>
+                            <li><a href="#">Hôtels</a></li>
+                            <li><a href="#">Restaurants et bars</a></li>
+                            <li><a href="#">Revente</a></li>
+                            <li><a href="#">Salons et Spas</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                <!--  -->
+            </div>
+            <!--  -->
+        </div>
+
+
+
+
+
+        <!-- Modal Catalogue (ad) -->
+        <div id="adModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="adModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="adModalLabel">Réserver son catalogue</h5>
+                        <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <label for="email">Adresse Email</label><input type="text" name="email" class="w-100"
+                            placeholder="Votre email">
+                        <div id="check" class="w-100">
+                            <input type="checkbox" name="consentBox"><label for="consentBox">J'accepte de recevoir le
+                                catalogue</label>
+                        </div>
+                        <button type="button" class="btn btn-success" data-bs-dismiss="modal">OK</button>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal News -->
+        <div id="newsModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="newsModalLabel">...</h5>
+                        <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">&times;</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <p class="newsModalText">
+                            ...
+                        </p>
+                        <div class="d-flex justify-content-center">
+                            <img id="newsModalImg" class="w-75" src="">
+                        </div>
+                        <div class="newsModalText"></div>
+                        <p id="author">Auteur.e : </p>
+                        <p id="date"></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer class="footer">
+        <hr>
+        <div class="d-flex justify-content-between">
+            <div id="socials">
+                <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-square-pinterest"></i></a>
+            </div>
+            <p>&copy; GBS - INTERIORS <span class="numbers">2023</span></p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
