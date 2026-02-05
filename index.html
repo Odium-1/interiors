@@ -96,94 +96,116 @@
             </button>
         </div>
 
-        <div id="separator" class="d-flex">
-            <div class="bg-grey"></div>
-            <span id="subTitle">
-                <h6 class="text-uppercase fw-bold">Nouvelle collection</h6>
+
+        <div class="heading d-flex align-items-center">
+            <div class="grey-line w-100"></div>
+            <span class="subTitle w-100 d-flex justify-content-center">
+                <h6 class=" text-uppercase fw-bold">Nouvelle&nbsp;collection</h6>
             </span>
-            <div class="bg-grey"></div>
         </div>
 
         <!-- En Avant -->
         <section id="enAvant" class="row text-uppercase justify-content-between">
-            <article class="col-5 col-md-2  box">
+            <article class="col-5 col-md-2 box">
                 <p>Chambres</p>
                 <img src="images/vignette-chambre.jpg" alt="Chambre">
             </article>
-            <article class="col-5 col-md-2  box">
+            <article class="col-5 col-md-2 box">
                 <p>Cuisines</p>
                 <img src="images/vignette-cuisine.jpg" alt="Cuisine">
             </article>
             <div class="divider"></div>
-            <article class="col-md-2 col-sm-2 box">
+            <article class="col-5 col-md-2 box">
                 <p>Salons</p>
                 <img src="images/vignette-fauteuil.jpg" alt="Salons">
             </article>
-            <article class="col-md-2 col-sm-2 box">
+            <article class="col-5 col-md-2 box">
                 <p>Bains</p>
                 <img src="images/vignette-sallebain.jpg" alt="Bains">
             </article>
         </section>
 
         <!-- Bottom section -->
-        <div id="wrap" class="row w-100">
+        <div id="wrap" class="row row-cols-1 row-cols-md-2 w-100">
             <!-- News -->
-            <section id="news" class="col-12 col-md-3 ">
-                <h6 class="fw-bold text-center">Dernières News</h6>
-                <div class="responsive-flex-wrap">
-                    <div id="ask1" class="button box p-4" data-bs-toggle="modal" data-bs-target="#newsModal">
-                        <p class="fw-bold text-uppercase"><span class="numbers">21</span> Octobre <span
-                                class="numbers">2020</span></p>
-                        <p>Découvrez notre collection Lodge et ses différents éléments modulables et créez ainsi votre
-                            combinaison!...</p>
-                        <p class="fw-bold text-end m-0">+ D'INFOS</p>
-                    </div>
-                    <div id="ask2" class="button box p-4" data-bs-toggle="modal" data-bs-target="#newsModal">
-                        <p class="fw-bold text-uppercase"><span class="numbers">14</span> Octobre <span
-                                class="numbers">2020</span></p>
-                        <p>Venez dès à présent découvrir dans notre magasin Interior's, l'opération Petits meubles enfants
-                            du <span class="numbers">14</span> novembre au <span class="numbers">31</span> décembre l ...
-                        </p>
-                        <p class="fw-bold text-end m-0">+ D'INFOS</p>
-                    </div>
+            <section id="news" class="col col-md-4">
+
+                <div class="heading d-flex align-items-center">
+                    <div class="grey-line w-100"></div>
+                    <span class="subTitle w-100 d-flex justify-content-center">
+                        <h6 class="fw-bold">Dernières&nbsp;news</h6>
+                    </span>
+                </div>
+
+                <div id="newsArticles" class="row row-cols-md-1 w-100 justify-content-between">
+                    <article id="ask1" class="col-5 m-md-0 button box p-4 d-flex flex-column justify-content-between"
+                        data-bs-toggle="modal" data-bs-target="#newsModal">
+                        <div class="content">
+                            <p class="previewTitle fw-bold text-uppercase col">Test Octobre</p>
+                            <p class="excerpt">
+                                Découvrez notre collection Lodge et ses différents éléments modulables et créez ainsi
+                                votre combinaison!</p>
+                        </div>
+                        <p class="fw-bold text-end m-0">+&nbsp;D'INFOS</p>
+                    </article>
+                    <article id="ask2" class="col-5 button box p-4 d-flex flex-column justify-content-between"
+                        data-bs-toggle="modal" data-bs-target="#newsModal">
+                        <div class="content">
+                            <p class="previewTitle fw-bold text-uppercase col">Test Octobre</p>
+                            <p class="excerpt">
+                                Découvrez notre collection Lodge et ses différents éléments modulables et créez ainsi
+                                votre combinaison!
+                            </p>
+                        </div>
+                        <p class="fw-bold text-end align-bottom m-0">+&nbsp;D'INFOS</p>
+                    </article>
                 </div>
             </section>
-         
+
             <!-- Deuxième partie -->
-            <div class="col row">
+            <div class="col col-md-8 row">
                 <!-- Middle -->
                 <section id="intro" class="col">
-                    <h5 class="fw-bold">Quelques mots sur notre société</h5>
-                    <p>
-                        Découvrez notre sélection de meubles contemporains et de mobilier moderne et design pour aménager
-                        votre intérieur. Plus de <span class="numbers">10</span>,<span class="numbers">000</span> objets
-                        deco et design en vente.
-                    </p>
-                    <p>> Préparer vos cadeaux et vous faire plaisir avec des milliers de produits disponibles et livrés chez
-                        vous en <span class="numbers">24</span>/<span class="numbers">48</span>h !</p>
-                    <p>> Noël <span class="numbers">2021</span> est déjà là! Célébrez un Noël design avec notre sélection
-                        d'idées de cadeaux originales
-                        et insolites. Découvrez notre sélection d'objets ludiques et insolites et faites le plein d'idées !
-                    </p>
-                    <p id="ask3" class="button w-25 border" data-bs-toggle="modal" data-bs-target="#newsModal">+ D'INFOS</p>
+                    <div>
+                        <h5 class="fw-bold">Quelques mots sur notre société</h5>
+                        <p>
+                            Découvrez notre sélection de meubles contemporains et de mobilier moderne et design pour
+                            aménager
+                            votre intérieur. Plus de <span class="numbers">10</span>,<span class="numbers">000</span> objets
+                            deco et design en vente.
+                        </p>
+                        <p>> Préparer vos cadeaux et vous faire plaisir avec des milliers de produits disponibles et livrés
+                            chez
+                            vous en <span class="numbers">24</span>/<span class="numbers">48</span>h !</p>
+                        <p class="d-none d-md-block">> Noël <span class="numbers">2021</span> est déjà là! Célébrez un Noël design avec notre
+                            sélection
+                            d'idées de cadeaux originales
+                            et insolites. Découvrez notre sélection d'objets ludiques et insolites et faites le plein
+                            d'idées !
+                        </p>
+                        <p class="button w-50 border">+&nbsp;D'INFOS</p>
+                    </div>
                 </section>
                 <!-- Side bar -->
                 <div id="side-bar" class="col">
-                    <div id="pub">
-                        <p class="text-uppercase ad-caption">Réservez<br>notre<br>catalogue</p>
-                        <p class="ad-button-caption" data-bs-toggle="modal" data-bs-target="#adModal">Cliquer<br>ICI</p>
-                        <img src="images/fond-book.png" alt="catalogue">
+                    <div class="align-right">
+                        <div id="pub">
+                            <p class="text-uppercase ad-caption">Réservez<br>notre<br>catalogue</p>
+                            <p class="ad-button-caption" data-bs-toggle="modal" data-bs-target="#adModal">Cliquer<br>ICI
+                            </p>
+                            <img src="images/fond-book.png" alt="catalogue">
+                        </div>
+                        <nav class="p-3">
+                            <h5 class="fw-bold">Références</h5>
+                            <ul class="p-0">
+                                <li><a href="#">Expositions</a></li>
+                                <li><a href="#">Hôtels</a></li>
+                                <li><a href="#">Restaurants et bars</a></li>
+                                <li><a href="#">Revente</a></li>
+                                <li><a href="#">Salons et Spas</a></li>
+                            </ul>
+                        </nav>
                     </div>
-                    <nav class="p-3">
-                        <h5 class="fw-bold">Références</h5>
-                        <ul class="p-0">
-                            <li><a href="#">Expositions</a></li>
-                            <li><a href="#">Hôtels</a></li>
-                            <li><a href="#">Restaurants et bars</a></li>
-                            <li><a href="#">Revente</a></li>
-                            <li><a href="#">Salons et Spas</a></li>
-                        </ul>
-                    </nav>
                 </div>
                 <!--  -->
             </div>

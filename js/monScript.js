@@ -11,8 +11,6 @@ let submit1 = document.querySelector("#ask1");
 submit1.addEventListener('click', e => newModal(1));
 let submit2 = document.querySelector("#ask2");
 submit2.addEventListener('click', e => newModal(2));
-let submit3 = document.querySelector("#ask3");
-submit3.addEventListener('click', e => newModal(3));
 
 // Attribution des éléments de la modal à des variables pour modification
 let title = document.getElementById("newsModalLabel");
