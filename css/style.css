@@ -13,8 +13,6 @@ ul {
 body {
     font-family: "antipasto_pro_regular";
     max-width: 1000px;
-    margin: 0 auto;
-    padding: 0 2rem 0 2rem;
 }
 
 .numbers {
@@ -47,22 +45,14 @@ a {
 }
 
 .row {
-    --bs-gutter-x:0;
+    --bs-gutter-x: 0;
 }
+
 /* ====== Header ====== */
 .header #top {
     height: 6px;
     background-color: rgb(131, 131, 131);
     max-width: 100%;
-}
-
-.header #title {
-    align-items: end;
-    padding: 10px;
-}
-
-.header #title h1 {
-    padding: 0 5px 0 5px;
 }
 
 .header #title h6 span {
@@ -72,28 +62,14 @@ a {
 /* --- Navbar --- */
 #nav #navbar-toggler {
     background-color: inherit;
-    margin: 7px 0 7px 0;
-    padding: 2px 10px 2px 10px;
     border: 1px solid rgba(0, 0, 0, 0.10);
-    border-radius: 2px;
 }
 
 #nav #navbar-toggler .fa-bars {
-    color: rgba(0, 0, 0, 0.30);
-
     font-size: 2em;
 }
 
 /* ====== Index ====== */
-/* --- Carousel --- */
-#carouselIndex {
-    margin-bottom: 10px;
-}
-
-#carouselIndex .carousel-caption {
-    padding-bottom: 0;
-}
-
 /* --- Heading --- */
 .heading {
     position: relative;
@@ -113,6 +89,7 @@ a {
     background-color: white;
     padding: 0 20px 0 20px;
 }
+
 /* --- En Avant --- */
 #enAvant article p {
     border-bottom: 3px solid lightgrey;
@@ -125,18 +102,6 @@ a {
 }
 
 /* --- Bottom section --- */
-
-
-#wrap #news div {
-    margin-bottom: 0;
-}
-
-
-#wrap #intro div {
-    padding: 0 10% 0 10%;
-}
-
-
 #wrap #side-bar #pub {
     position: relative;
 }
@@ -156,17 +121,16 @@ a {
     left: 13px;
 }
 
-#wrap #side-bar .align-right #pub .ad-button-caption:hover {
+#wrap #side-bar #pub .ad-button-caption:hover {
     cursor: pointer;
 }
 
-#wrap #side-bar .align-right img {
+#wrap #side-bar img {
     width: 227px;
 }
 
 /* ===== Footer ===== */
 .footer i {
-    color: rgb(52, 122, 226);
     font-size: xx-large;
 }
 
@@ -201,16 +165,4 @@ a {
 #newsModal #newsModalImg {
     margin-bottom: 1rem;
     border-radius: 10px;
-}
-
-/* ===== Responsive ===== */
-/* --- portable --- */
-@media screen and (max-width: 767px) {
-    .header #title {
-        align-items: center;
-    }
-
-    #wrap #news {
-        margin-bottom: 20px;
-    }
 }

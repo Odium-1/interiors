@@ -17,12 +17,12 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="px-4 mx-auto my-0">
     <header class="header p-0 container-fluid text-center">
         <div id="top"></div>
-        <div id="title" class="d-flex flex-column flex-md-row justify-content-center">
+        <div id="title" class="p-2 align-items-center align-items-md-end d-flex flex-column flex-md-row justify-content-center">
             <h6>Magazine en Ligne </h6>
-            <h1 class="text-uppercase m-0">INTERIORS</h1>
+            <h1 class="text-uppercase m-0 px-2">INTERIORS</h1>
             <h6> Nos Meilleures Idées
             </h6>
         </div>
@@ -30,9 +30,9 @@
         <!-- Navbar -->
         <div id="nav" class="box">
             <div class="d-block d-md-none">
-                <button id="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                <button id="navbar-toggler" class="my-2 py-1 px-3 rounded-2" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
                     aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
-                    <span><i class="fa-solid fa-bars d-flex justify-content-center"></i></span>
+                    <span><i class="fa-solid fa-bars d-flex justify-content-center text-dark opacity-50"></i></span>
                 </button>
             </div>
             <div id="menu" class="navbar-collapse collapse justify-content-center d-md-block">
@@ -68,7 +68,7 @@
 
     <main>
         <!-- bootstrap carousel-->
-        <div id="carouselIndex" class="carousel slide d-none d-md-block">
+        <div id="carouselIndex" class="carousel slide d-none d-md-block mb-1">
             <div class="carousel-inner">
                 <div class="carousel-item active">
                     <img src="images/chambre-blanche.jpg" class="d-block w-100" alt="Chambre blanche">
@@ -83,7 +83,7 @@
                     <img src="images/cuisine.jpg" class="d-block w-100" alt="Cuisine">
                 </div>
             </div>
-            <div class="carousel-caption w-100 text-uppercase start-0 bottom-0 bg-dark opacity-75">
+            <div class="carousel-caption pb-0 w-100 text-uppercase start-0 bottom-0 bg-dark opacity-75">
                 <h4>Pour trouver <span class="h1 big">les meilleures</span> solutions...</h4>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselIndex" data-bs-slide="prev">
@@ -128,7 +128,7 @@
         <!-- Bottom section -->
         <div id="wrap" class="row row-cols-1 row-cols-md-2 w-100">
             <!-- News -->
-            <section id="news" class="col col-md-4">
+            <section id="news" class="col col-md-4 mb-3 mb-md-0">
 
                 <div class="heading d-flex align-items-center">
                     <div class="grey-line w-100"></div>
@@ -166,18 +166,21 @@
             <div class="col col-md-8 row">
                 <!-- Middle -->
                 <section id="intro" class="col">
-                    <div>
+                    <div class="px-4">
                         <h5 class="fw-bold">Quelques mots sur notre société</h5>
                         <p>
                             Découvrez notre sélection de meubles contemporains et de mobilier moderne et design pour
                             aménager
-                            votre intérieur. Plus de <span class="numbers">10</span>,<span class="numbers">000</span> objets
+                            votre intérieur. Plus de <span class="numbers">10</span>,<span class="numbers">000</span>
+                            objets
                             deco et design en vente.
                         </p>
-                        <p>> Préparer vos cadeaux et vous faire plaisir avec des milliers de produits disponibles et livrés
+                        <p>> Préparer vos cadeaux et vous faire plaisir avec des milliers de produits disponibles et
+                            livrés
                             chez
                             vous en <span class="numbers">24</span>/<span class="numbers">48</span>h !</p>
-                        <p class="d-none d-md-block">> Noël <span class="numbers">2021</span> est déjà là! Célébrez un Noël design avec notre
+                        <p class="d-none d-md-block">> Noël <span class="numbers">2021</span> est déjà là! Célébrez un
+                            Noël design avec notre
                             sélection
                             d'idées de cadeaux originales
                             et insolites. Découvrez notre sélection d'objets ludiques et insolites et faites le plein
@@ -191,7 +194,8 @@
                     <div class="float-end">
                         <div id="pub">
                             <p class="text-uppercase ad-caption">Réservez<br>notre<br>catalogue</p>
-                            <p class="ad-button-caption text-center text-white" data-bs-toggle="modal" data-bs-target="#adModal">Cliquer<br>ICI
+                            <p class="ad-button-caption text-center text-white" data-bs-toggle="modal"
+                                data-bs-target="#adModal">Cliquer<br>ICI
                             </p>
                             <img src="images/fond-book.png" alt="catalogue">
                         </div>
@@ -278,9 +282,9 @@
         <hr>
         <div class="d-flex flex-column flex-md-row align-items-center justify-content-between">
             <div id="socials">
-                <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
-                <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
-                <a href="#"><i class="fa-brands fa-square-pinterest"></i></a>
+                <a href="#"><i class="fa-brands fa-square-x-twitter text-primary"></i></a>
+                <a href="#"><i class="fa-brands fa-square-facebook text-primary"></i></a>
+                <a href="#"><i class="fa-brands fa-square-pinterest text-primary"></i></a>
             </div>
             <p>&copy; GBS - INTERIORS <span class="numbers">2023</span></p>
         </div>
