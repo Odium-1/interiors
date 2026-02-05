@@ -18,11 +18,11 @@
 </head>
 
 <body>
-    <header class="header container-fluid text-center">
+    <header class="header p-0 container-fluid text-center">
         <div id="top"></div>
-        <div id="title">
+        <div id="title" class="d-flex flex-column flex-md-row justify-content-center">
             <h6>Magazine en Ligne </h6>
-            <h1 class="text-uppercase">INTERIORS</h1>
+            <h1 class="text-uppercase m-0">INTERIORS</h1>
             <h6> Nos Meilleures Idées
             </h6>
         </div>
@@ -32,11 +32,11 @@
             <div class="d-block d-md-none">
                 <button id="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
                     aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
-                    <span><i class="fa-solid fa-bars"></i></span>
+                    <span><i class="fa-solid fa-bars d-flex justify-content-center"></i></span>
                 </button>
             </div>
             <div id="menu" class="navbar-collapse collapse justify-content-center d-md-block">
-                <ul class="navbar-nav text-center">
+                <ul class="navbar-nav text-center flex-column flex-md-row justify-content-evenly">
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="#">
                             O<span class="numbers">1</span>.Accueil</a>
@@ -83,7 +83,7 @@
                     <img src="images/cuisine.jpg" class="d-block w-100" alt="Cuisine">
                 </div>
             </div>
-            <div class="carousel-caption text-uppercase">
+            <div class="carousel-caption w-100 text-uppercase start-0 bottom-0 bg-dark opacity-75">
                 <h4>Pour trouver <span class="h1 big">les meilleures</span> solutions...</h4>
             </div>
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselIndex" data-bs-slide="prev">
@@ -105,7 +105,7 @@
         </div>
 
         <!-- En Avant -->
-        <section id="enAvant" class="row text-uppercase justify-content-between">
+        <section id="enAvant" class="row text-uppercase justify-content-between text-center">
             <article class="col-5 col-md-2 box">
                 <p>Chambres</p>
                 <img src="images/vignette-chambre.jpg" alt="Chambre">
@@ -114,7 +114,7 @@
                 <p>Cuisines</p>
                 <img src="images/vignette-cuisine.jpg" alt="Cuisine">
             </article>
-            <div class="divider"></div>
+            <div class="divider w-100 d-block d-md-none"></div>
             <article class="col-5 col-md-2 box">
                 <p>Salons</p>
                 <img src="images/vignette-fauteuil.jpg" alt="Salons">
@@ -188,10 +188,10 @@
                 </section>
                 <!-- Side bar -->
                 <div id="side-bar" class="col">
-                    <div class="align-right">
+                    <div class="float-end">
                         <div id="pub">
                             <p class="text-uppercase ad-caption">Réservez<br>notre<br>catalogue</p>
-                            <p class="ad-button-caption" data-bs-toggle="modal" data-bs-target="#adModal">Cliquer<br>ICI
+                            <p class="ad-button-caption text-center text-white" data-bs-toggle="modal" data-bs-target="#adModal">Cliquer<br>ICI
                             </p>
                             <img src="images/fond-book.png" alt="catalogue">
                         </div>
@@ -276,7 +276,7 @@
 
     <footer class="footer">
         <hr>
-        <div class="d-flex justify-content-between">
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-between">
             <div id="socials">
                 <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
                 <a href="#"><i class="fa-brands fa-square-facebook"></i></a>
