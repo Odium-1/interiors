@@ -1,55 +1,84 @@
-/* == Cahier des charges :
+/* == Cahier des charges         :
 * Modifier mon script pour que :
-* - au chargement de la page, il charge chaque article de news possible (de 1 à 5)
-* - il attribue aléatoirement mes articles à un des deux articles sur le site
+* ok - au chargement de la page, il charge chaque article de news possible (de 1 à 5)
+* ok - il attribue aléatoirement mes articles à un des deux articles sur le site
 * - il affiche le titre et un extrait de l'article dans l'aperçu
 * - il affiche une modal avec l'article complet lorsque l'aperçu est cliqué
 */
 
-// Fonction makeURL(n)
-// paramètre : n = numéro de la requête (valeur de 1 à 3)
-// résultat : URL tbads.eu qui termine en 1, 2 ou 3
-function makeURL(num) {
+// Fonction assembleURL(n)
+// paramètre : n = numéro de la requête
+// résultat : URL tbads.eu demandant un article de 1 à 5
+function assembleURL(num) {
         return (`https://www.tbads.eu/greta/kercode/ajax/?article=${num}`);
 };
 
-// ajoute des eventListener(load)
+document.addEventListener("DOMContentLoaded", APIrequest());
+let articles = [];
+// === Requête API
+// paramètre : /
+// résultat : stocke les réponses json de 1 à 5 dans mon tableau "articles"
+function APIrequest() {
+        for (i = 1; i <= 5; i++) {
+                let URL = assembleURL(i);
+                fetch(URL)
+                        .then(response => response.json()) // récupère la data en json
+                        .then(articles.push(response))
+                        .then(preview(articles, article1, 0))
+                        .then(preview(articles, article2, 1))
+                        .catch(error => console.log("Erreur :", error))
+        };
+};
+
+// Fonction getRandomInt()
+// paramètre : /
+// résultat : chiffre aléatoire entre 1 et 5
+function getRandomInt() {
+        return Math.ceil(Math.random() * 5);
+}
+let article1 = getRandomInt();
+let article2 = getRandomInt();
+
+
+
+
+// ajoute des eventListener(click)
 // demande newModal
 let submit1 = document.querySelector("#ask1");
-submit1.addEventListener('click', e => newModal(1));
+submit1.addEventListener('click', e => newModal(articles[article1]));
 let submit2 = document.querySelector("#ask2");
-submit2.addEventListener('load', e => newModal(2));
+submit2.addEventListener('click', e => newModal(articles[article2]));
 
-// Attribution des éléments de la modal à des variables pour modification
-let title = document.getElementById("newsModalLabel");
-let content = document.querySelectorAll(".newsModalText");
-let picture = document.getElementById("newsModalImg");
-let author = document.getElementById("author");
-let date = document.getElementById("date");
+// Sélection des éléments à remplir
+let title = document.getElementById("newsModalLabel");          // titre modal
+let content = document.querySelectorAll(".newsModalText");      // texte modal
+let picture = document.getElementById("newsModalImg");          // img modal
+let author = document.getElementById("author");                 // auteur 
+let date = document.getElementById("date");                     // date
+let previewTitle = document.querySelectorAll(".previewTitle");  // titre preview
+let excerpt = document.querySelectorAll(".excerpt");            // texte preview
 
-// Fonction newModal(n) efface le contenu de la modal avant d'appeler la requête API
-// paramètre : n =  le numéro de la requête
-// résultat : vide la modal de son contenu actuel, et appelle APIrequest avec le numéro de la requête pour param
-function newModal(n) {
+// Fonction newModal() efface le contenu de la modal avant d'appeler display()
+// paramètre : /
+// résultat : vide la modal de son contenu actuel
+function newModal(data) {
         title.innerText = "...";
         content[0].innerText = "...";
         content[1].innerHTML = "";
         picture.src = "";
         author.innerText = "Auteur.e : ";
         date.innerText = "";
-        APIrequest(n);
+        display(data);
 }
 
-// === Requête API
-// paramètre : prend en paramètre le nombre attribué aux boutons "+ d'infos"
-// résultat : retourne des données json selon le nombre demandé
-function APIrequest(n) {
-        let URL = makeURL(n);
-        fetch(URL)
-                .then(response => response.json()) // récupère la data json de la réponse
-                .then(response => display(response)) // envoie la data dans la fonction de màj du graphique
-                .catch(error => console.log("Erreur :", error));
-};
+// Fonction preview(data)
+// paramètre : data = données de ma requête API
+//             num  = numéro de l'article 
+// résultat : affiche le titre + résumé de l'article
+function preview(data, num, index) {
+        previewTitle[index].innerText = data[num].title
+        excerpt[index] = data[num].content[0];
+}
 
 // === Fonction display(data)
 // paramètre : les données en json renvoyées par ma requête fetch()
